@@ -10,7 +10,7 @@
 
 ## About me
 
-I'm a computer science graduate from the **University of Jordan**. I build REST APIs with **C# and ASP.NET Core**. During my software development internship at **Amazon Payments**, I contributed to payment-processing software and worked with feature flags and monitored rollouts.
+I'm a computer science graduate from the **University of Jordan**. I build REST APIs with **C# and ASP.NET Core**.
 
 ## Featured projects
 
@@ -20,24 +20,58 @@ My graduation project backend supports book discovery, personal libraries, revie
 
 `C#` · `.NET 8` · `ASP.NET Core` · `EF Core` · `SQL Server`
 
+<details>
+<summary><strong>Explore the backend architecture</strong></summary>
+
+The API exposes book, library, review, and reading-session endpoints. The diagram shows the project dependencies.
+
+```mermaid
+flowchart LR
+    API["ASP.NET Core API"] --> App["Application"]
+    API --> Infra["Infrastructure"]
+    App --> Domain["Domain"]
+    Infra --> App
+    Infra --> Domain
+    Infra --> DB[("SQL Server")]
+```
+
+</details>
+
 ### [Bilingual Developer Portfolio](https://github.com/Huthaifa-Abdallah/portfolio)
 
 A personal site in English and Arabic, with right-to-left layouts and light and dark themes.
 
 `Astro` · `Tailwind CSS`
 
+## Beyond the repositories
+
+- **Amazon Payments** · Contributed to payment-processing software, worked with feature flags, and helped monitor rollouts.
+- **IEEE Computer Society, University of Jordan** · Contributed to the chapter’s ASP.NET Core backend and authored problems for Code Escape 2024.
+- **ACM Student Chapter, University of Jordan** · Coached students on algorithms and data structures through mock contests and post-contest analysis.
+
 ## Competitive programming
 
-I've solved **600+ programming problems**. I practice on Codeforces and LeetCode and have authored contest problems with the IEEE Computer Society student chapter at the University of Jordan.
+I've solved **600+ programming problems**. I practice on Codeforces and LeetCode.
 
 ## Languages & tools
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,cpp,git,github,linux,html,css,js,bootstrap,astro,tailwind&amp;perline=7&amp;theme=dark">
-    <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,cpp,git,github,linux,html,css,js,bootstrap,astro,tailwind&amp;perline=7&amp;theme=light" alt="C#, .NET, Visual Studio, C++, Git, GitHub, Linux, HTML, CSS, JavaScript, Bootstrap, Astro, and Tailwind CSS">
-  </picture>
-</p>
+**Backend & data**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cs,dotnet,cpp,php,mysql&amp;perline=7&amp;theme=dark"><img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,php,mysql&amp;perline=7&amp;theme=light" alt="C#, .NET, C++, PHP, and MySQL"></picture>
+<br>
+<img alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET_Core-512BD4?logo=dotnet&amp;logoColor=white">
+<img alt="Entity Framework Core" src="https://img.shields.io/badge/EF_Core-512BD4?logo=dotnet&amp;logoColor=white">
+<img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-424C5A">
+
+**Frontend**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,bootstrap,astro,tailwind&amp;perline=7&amp;theme=dark"><img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,astro,tailwind&amp;perline=7&amp;theme=light" alt="HTML, CSS, JavaScript, Bootstrap, Astro, and Tailwind CSS"></picture>
+
+**Development tools**
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=visualstudio,git,github,linux,docker&amp;perline=7&amp;theme=dark"><img src="https://skillicons.dev/icons?i=visualstudio,git,github,linux,docker&amp;perline=7&amp;theme=light" alt="Visual Studio, Git, GitHub, Linux, and Docker"></picture>
+<br>
+<img alt="Swagger" src="https://img.shields.io/badge/Swagger-294A15?logo=swagger&amp;logoColor=white">
 
 ## GitHub streak
 
